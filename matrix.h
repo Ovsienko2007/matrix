@@ -2,6 +2,7 @@
 #define MATRIX_H_
 
 #include <stdio.h>
+#include <assert.h>
 
 int min_triangle_matrix(const int *matrix, int size);
 

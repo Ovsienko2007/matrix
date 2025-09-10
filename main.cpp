@@ -5,19 +5,21 @@
 int main(){    
     
 
-    int l[6];
-    scan_triangle_matrix((int *)l, 3);
+    int triangle_matrix[6];
+    scan_triangle_matrix((int *)triangle_matrix, 3);
 
-    print_triangle_matrix((int *)l, 3);
+    print_triangle_matrix((int *)triangle_matrix, 3);
 
-    printf("%d ", max_triangle_matrix((int *)l, 3));
-    printf("%d", min_triangle_matrix((int *)l, 3));
-    printf("\n______________________________\n");
-    int s[9];
+    printf("Maximum matrix element: %d\n", max_triangle_matrix((int *)triangle_matrix, 3));
+    printf("Minimum matrix element: %d\n", min_triangle_matrix((int *)triangle_matrix, 3));
+    printf("______________________________\n");
 
-    scan_square_matrix((int *)s, 3, 3);
-    print_square_matrix((int *)s, 3, 3);
-    printf("%d ", max_square_matrix((int *)s, 3, 3));
-    printf("%d", min_square_matrix((int *)s, 3, 3));
+    int square_matrix[3][3]={};
+
+    scan_square_matrix((int *)square_matrix, 3, 3);
+    print_square_matrix((int *)square_matrix, 3, 3);
+    printf("Maximum matrix element: %d\n", max_square_matrix((int *)square_matrix, 3, 3));
+    printf("Minimum matrix element: %d\n", min_square_matrix((int *)square_matrix, 3, 3));
+    
     return 0;
 }
