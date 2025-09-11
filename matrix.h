@@ -3,6 +3,15 @@
 
 #include <stdio.h>
 #include <assert.h>
+#include <math.h>
+
+int min_hui_matrix(int *matrix, size_t size);
+
+int max_hui_matrix(int *matrix, size_t size);
+
+size_t scan_hui_matrix(int *data, int size_y);
+
+void print_hui_matrix(const int *data, int size_y);
 
 int min_triangle_matrix(const int *matrix, int size);
 
